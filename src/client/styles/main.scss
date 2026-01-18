@@ -1,0 +1,6 @@
+// Main entry point for styles
+// Import order matters: abstracts first, then base, components, layout
+
+@use 'base';
+@use 'components';
+@use 'layout';

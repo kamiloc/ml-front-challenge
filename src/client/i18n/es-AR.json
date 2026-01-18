@@ -1,0 +1,71 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "retry": "Reintentar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "logo": "Mercado Libre - Verificación de datos"
+  },
+  "errors": {
+    "title": "Error",
+    "invalidToken": "El enlace de verificacion es invalido o ha expirado.",
+    "missingToken": "Falta el token de verificacion. Por favor, utiliza el enlace enviado a tu correo.",
+    "networkError": "Error de conexion. Por favor, verifica tu conexion a internet.",
+    "serverError": "Error del servidor. Por favor, intenta nuevamente mas tarde."
+  },
+  "form": {
+    "title": "Verificacion de datos",
+    "subtitle": "Por favor, confirma o actualiza tus datos para continuar con tu compra.",
+    "fullname": {
+      "label": "Nombre completo",
+      "placeholder": "Ingresa tu nombre completo"
+    },
+    "country": {
+      "label": "Pais",
+      "placeholder": "Selecciona tu pais"
+    },
+    "address": {
+      "label": "Direccion",
+      "placeholder": "Ingresa tu direccion completa"
+    },
+    "captcha": {
+      "label": "Verificacion de seguridad",
+      "verified": "Verificado"
+    },
+    "submit": "Confirmar datos",
+    "submitting": "Enviando...",
+    "successTitle": "Datos verificados",
+    "successMessage": "Tus datos han sido verificados correctamente. Seras redirigido en breve."
+  },
+  "validation": {
+    "fullname": {
+      "required": "El nombre completo es obligatorio",
+      "minLength": "El nombre debe tener al menos 2 caracteres",
+      "maxLength": "El nombre no puede tener mas de 100 caracteres",
+      "invalidCharacters": "El nombre solo puede contener letras y espacios"
+    },
+    "country": {
+      "required": "Debes seleccionar un pais"
+    },
+    "address": {
+      "required": "La direccion es obligatoria",
+      "minLength": "La direccion debe tener al menos 5 caracteres",
+      "maxLength": "La direccion no puede tener mas de 200 caracteres"
+    },
+    "captcha": {
+      "required": "Debes completar la verificacion de seguridad",
+      "expired": "La verificacion ha expirado. Por favor, completala nuevamente.",
+      "failed": "La verificacion de seguridad fallo. Por favor, intenta nuevamente.",
+      "loading": "Cargando verificacion de seguridad..."
+    },
+    "token": {
+      "required": "Token de verificacion requerido",
+      "maxLength": "Token invalido",
+      "invalidFormat": "Formato de token invalido"
+    },
+    "referrer": {
+      "maxLength": "URL de referencia demasiado larga",
+      "invalidFormat": "Formato de URL de referencia invalido"
+    }
+  }
+}
